@@ -1,0 +1,18 @@
+responses:
+   utter_greet:
+       - text: |
+           Hello! How can I help you?
+       - text: |
+           Hi!
+   utter_help:
+       - text: |
+            I can tell you about stock prices and car prices. What would you like to know today?  
+   utter_stocks:
+       - text: |
+           Which Ticker price would you like to know about?
+       - text: |
+           Sure, what's the Ticker for the stock?
+       - text: |
+           Sure, what's the Ticker?
+       - text: |
+           Sure, Ticker please?

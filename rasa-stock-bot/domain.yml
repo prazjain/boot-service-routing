@@ -1,0 +1,37 @@
+version: '2.0'
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true
+intents:
+- greet
+- help
+- stocks
+- stocks_inform
+entities:
+- company
+- ticker
+
+responses:
+   utter_greet:
+       - text: |
+           Hello! How can I help you?
+       - text: |
+           Hi!
+   utter_help:
+       - text: |
+            I can tell you about stock prices and car prices. What would you like to know today?  
+   utter_stocks:
+       - text: |
+           Which Ticker price would you like to know about?
+       - text: |
+           Sure, what's the Ticker for the stock?
+       - text: |
+           Sure, what's the Ticker?
+       - text: |
+           Sure, Ticker please?
+
+actions:
+ - utter_greet
+ - utter_help
+ - utter_stocks
+ - action_stocksprice

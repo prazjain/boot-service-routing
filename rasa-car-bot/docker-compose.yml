@@ -1,0 +1,25 @@
+version: '3'
+# Create network before running this command:
+# docker network create rasa-faq-bot
+services:
+    rasa-carprice-bot-chatbot:
+        build: 
+            dockerfile: chatbot.Dockerfile
+        ports:
+            - "5007:5005"
+        networks: 
+            - rasa-carprice-bot
+            - bot-network
+    rasa-carprice-bot-actions:
+        build: 
+            dockerfile: actions.Dockerfile
+        ports:
+            - "5057:5055"
+        networks: 
+            - rasa-carprice-bot
+networks:
+    rasa-carprice-bot:
+        name: rasa-carprice-bot
+    bot-network:
+        name: bot-network
+

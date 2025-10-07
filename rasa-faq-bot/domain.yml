@@ -1,0 +1,18 @@
+version: '2.0'
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true
+intents:
+- faq_prompt_intent
+- faq_carprice_enquiry_intent
+- faq_stock_enquiry_intent
+
+responses:
+   utter_faq_prompt:
+       - text: |
+            I can tell you about stock prices and car prices. What would you like to know today?  
+
+actions:
+ - utter_faq_prompt
+ - faq_carprice_enquiry_action
+ - faq_stock_enquiry_action

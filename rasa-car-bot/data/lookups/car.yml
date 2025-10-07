@@ -1,0 +1,15 @@
+version: "2.0"
+nlu:
+  - lookup: car
+    examples: |
+      - Tesla
+      - BMW
+      - Mercedes
+      - Mercedes Benz
+      - Ford
+      - Vauxhall
+      - Audi
+      - Honda
+      - Toyota
+      - Nissan
+      - Lotus

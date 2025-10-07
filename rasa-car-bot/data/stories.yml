@@ -1,0 +1,17 @@
+version: "2.0"
+stories:
+  - story: Users suggests they want to know about Car price
+    steps:
+      - intent: carprice_prompt_intent
+      - action: utter_carprice_prompt
+      - intent: carprice_enquiry_intent
+        entities:
+          - car: "Tesla"
+      - action: carprice_enquiry_action
+
+  - story: User asks for a car's price
+    steps:
+      - intent: carprice_enquiry_intent
+        entities:
+          - car: "Tesla"
+      - action: carprice_enquiry_action

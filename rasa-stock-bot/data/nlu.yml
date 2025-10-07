@@ -1,0 +1,107 @@
+nlu:
+- intent: greet
+  examples: |
+    - hi
+    - hello
+    - hey
+    - helloo
+    - hellooo
+    - g morining
+    - gmorning
+    - good morning
+    - morning
+    - good day
+    - good afternoon
+    - good evening
+    - greetings
+    - greeting
+    - good to see you
+    - its good seeing you
+    - how are you
+    - how're you
+    - how are you doing
+    - how ya doin'
+    - how ya doin
+    - how is everything
+    - how is everything going
+    - how's everything going
+    - how is you
+    - how's you
+    - how are things
+    - how're things
+    - how is it going
+    - how's it going
+    - how's it goin'
+    - how's it goin
+    - how is life been treating you
+    - how's life been treating you
+    - how have you been
+    - how've you been
+    - what is up
+    - what's up
+    - what is cracking
+    - what's cracking
+    - what is good
+    - what's good
+    - what is happening
+    - what's happening
+    - what is new
+    - what's new
+    - what is neww
+    - g’day
+    - howdy
+
+- intent: help
+  examples: |
+    - What can you do?
+    - Help
+    - What are you capable of?
+    - I don't know what I can do?
+    - Tell me what I can do?
+    - Tell me?
+    - What are my options?
+    - Tell me my options?
+
+- intent: stocks
+  examples: |
+    - I want to know stock prices?
+    - I want to know ticker prices?
+    - I want to know more about companies?
+    - Tell me stock prices
+    - What are stock prices
+    - Stock price
+    - Ticker price
+    - Stocks
+    - Today's price
+    - Today's stock price
+    - Company stock price
+    - can you tell me stock price
+
+- intent: stocks_inform
+  examples: |
+    - [GOOG](ticker)
+    - I want to know about company [TSLA](ticker)
+    - Tell me about [MSFT](ticker)
+    - Ticker price [GOOG](ticker)
+    - Stock price [AAPL](ticker)
+    - [AMZN](ticker) ticker price
+    - How is [FB](ticker) doing
+    - [PYPL](ticker) performance
+    - [UBER](ticker) stats
+    - I want to know about company [Avalanche Biotechnologies Inc](company)
+    - Tell me about [Aoxin Tianli Group Inc](company)
+    - company price [ARCA biopharma Inc](company)
+    - Stock price [American Capital Ltd](company)
+    - [Adobe Systems Incorporated](company) company price
+    - How is [Applied Materials Inc](company) doing
+    - [Ascent Solar Technologies Inc](company) performance
+    - [Boulevard Acquisition Corp](company) stats
+    - [California First National Bancorp](company)
+    - I want to know about company [Tesla Motors Inc](company)
+    - Tell me about [Google Inc](company)
+    - company price [Facebook Inc](company)
+    - Stock price [Adobe Systems Incorporated](company)
+    - [eBay Inc](company) company price
+    - How is [Microsoft Corporation](company) doing
+    - [Marlin Business Services Corp](company) performance
+    - [Merus Labs International Inc](company) stats

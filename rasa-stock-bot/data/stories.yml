@@ -1,0 +1,44 @@
+stories:
+ - story: greet help stocks stocks_inform
+   steps:
+   - intent: greet
+   - action: utter_greet
+   - intent: help
+   - action: utter_help
+   - intent: stocks
+   - action: utter_stocks
+   - intent: stocks_inform
+     entities:
+       - company: "Apple Inc."
+       - ticker: "AAPL"
+   - action: action_stocksprice
+
+ - story: greet stocks stocksinform
+   steps:
+   - intent: greet
+   - action: utter_greet
+   - intent: stocks
+   - action: utter_stocks
+   - intent: stocks_inform
+     entities:
+       - company: "Apple Inc."
+       - ticker: "AAPL"
+   - action: action_stocksprice
+
+ - story: stocks stocksinform
+   steps:
+     - intent: stocks
+     - action: utter_stocks
+     - intent: stocks_inform
+       entities:
+         - company: "Apple Inc."
+         - ticker: "AAPL"
+     - action: action_stocksprice
+
+ - story: stocksinform
+   steps:
+   - intent: stocks_inform
+     entities:
+     - company: "Apple Inc."
+     - ticker: "AAPL"
+   - action: action_stocksprice

@@ -1,0 +1,24 @@
+version: '3'
+# Create network before running this command:
+# docker network create rasa-stock-bot
+services:
+    rasa-stock-bot-chatbot:
+        build: 
+            dockerfile: chatbot.Dockerfile
+        ports:
+            - "5005:5005"
+        networks: 
+            - rasa-stock-bot
+            - bot-network
+    rasa-stock-bot-actions:
+        build: 
+            dockerfile: actions.Dockerfile
+        ports:
+            - "5055:5055"
+        networks: 
+            - rasa-stock-bot
+networks:
+    rasa-stock-bot:
+        name: rasa-stock-bot
+    bot-network:
+        name: bot-network

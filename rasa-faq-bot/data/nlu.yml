@@ -1,0 +1,39 @@
+version: "2.0"
+
+nlu:
+- intent: faq_prompt_intent
+  examples: |
+    - hi
+    - hello
+    - hey
+    - How can you help
+    - Can you help
+    - I need help
+    - help
+    - Good morning
+    - Tell me what I can do?
+    - Tell me what you can do?
+    - What are my options?
+    - Tell me my options?
+
+- intent: faq_carprice_enquiry_intent
+  examples: |
+    - car prices
+    - tell me about car prices
+    - i want to know about car price
+    - i want to know car price
+    -
+- intent: faq_stock_enquiry_intent
+  examples: |
+    - I want to know stock prices?
+    - I want to know ticker prices?
+    - I want to know more about companies?
+    - Tell me stock prices
+    - What are stock prices
+    - Stock price
+    - Ticker price
+    - Stocks
+    - Today's price
+    - Today's stock price
+    - Company stock price
+    - can you tell me stock price

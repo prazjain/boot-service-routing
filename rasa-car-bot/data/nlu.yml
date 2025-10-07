@@ -1,0 +1,23 @@
+version: "2.0"
+
+nlu:
+- intent: carprice_prompt_intent
+  examples: |
+    - I want to know car prices
+    - I want to know more about cars
+    - Tell me car prices
+    - Car price
+    - Cars
+    - Can you tell me car price
+
+- intent: carprice_enquiry_intent
+  examples: |
+    - [Tesla](car)
+    - [Ford](car)
+    - I want to know about car [Tesla](car)
+    - Tell me about car [Ford](car)
+    - Car price [Tesla](car)
+    - [Tesla](car) car price
+    - Tell me about [BMW](car)
+    - Car price for [Mercedes](car)
+    - Car price [Honda](car)

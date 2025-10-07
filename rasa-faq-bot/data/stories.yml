@@ -1,0 +1,27 @@
+version: "2.0"
+
+stories:
+ - story: greet car price
+   steps:
+   - intent: faq_prompt_intent
+   - action: utter_faq_prompt
+   - intent: faq_carprice_enquiry_intent
+   - action: faq_carprice_enquiry_action
+
+ - story: greet stock
+   steps:
+     - intent: faq_prompt_intent
+     - action: utter_faq_prompt
+     - intent: faq_stock_enquiry_intent
+     - action: faq_stock_enquiry_action
+
+ - story: car price
+   steps:
+     - intent: faq_carprice_enquiry_intent
+     - action: faq_carprice_enquiry_action
+
+ - story: stock stock
+   steps:
+     - intent: faq_stock_enquiry_intent
+     - action: faq_stock_enquiry_action
+
